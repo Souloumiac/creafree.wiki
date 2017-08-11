@@ -2,7 +2,7 @@
 
 ## ## ## ## ## ## The times must change
 
-Present Technical trends are not favorable to the Planet Earth, nor to living species or to humanity. The times must change. This mainly depends on creativity. Blue Led reduces drastically energy consumption. Its creator, who finally received a Nobel Prize, met very severe difficulties to develop his creation because the company he worked refused his idea. 
+Present Technical trends are not favorable to the Planet Earth, nor to living species or to humanity. The times must change. This mainly depends on creativity. Blue Led reduces drastically energy consumption. Its creator, who finally received a Nobel Prize, met very severe difficulties to develop his creation because the leaders of the company he worked for refused his concept and research (see Annex 1). 
 
 Thousands of similar creations are needed. According to studies made, the creative potential of humanity is enormous. 90% of human beings, whatever their social rank, are potential creators. But real progress is difficult because many creations contradict the interests of the establishment that today governs the World. 
 
