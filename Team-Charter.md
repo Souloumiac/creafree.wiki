@@ -1,4 +1,4 @@
-# # # # # # WELCOME TO THE CREAFREE WIKI
+# # # # # # WELCOME TO WIKI CREAFREE
 
 ## ## ## ## ## ## The times must change
 
