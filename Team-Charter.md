@@ -10,7 +10,7 @@ The aim of Creafree is to allow other interests to get out of the box. When the 
 
 ## ## ## ## ## ## Empower Creators
 
-International treaties recognize intellectual property. Article 27 of the 1948 Universal Declaration states: "Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author."  
+International treaties recognize intellectual property. Article 27 of the 1948 Universal Declaration states: "Everyone has the right to the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author" (see Annex 2). 
 
 Most of the states have ratified the international pacts derived from this Declaration and guarantee to the author a lifetime ownership of their original works, plus to their heirs a duration of at least fifty years after their death.
 
